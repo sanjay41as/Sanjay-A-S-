@@ -1,4 +1,4 @@
-Hi, I'm Sanjay A S 👋
+## Hi, I'm Sanjay A S 👋 ##
 
 ### 📊 Data Analyst | Excel • SQL • Power BI • Python • DAX • Power Query
 
