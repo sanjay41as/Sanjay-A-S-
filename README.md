@@ -1,6 +1,6 @@
 ## Hi, I'm Sanjay A S 👋 ##
 
-### 📊 Data Analyst | Excel • SQL • Power BI • Python • DAX • Power Query
+### 📊 Data Analyst | Excel • SQL • Power BI • Python • DAX • Power Query • Tableau
 
 I'm a Data Analyst from Kerala, India, with a Mechanical Engineering background and 2 years of hands-on automotive experience managing inventory data, MIS reporting, and operational analysis. I turn raw business data into clear insights and interactive dashboards that support data-driven decisions.
 
